@@ -1,0 +1,13 @@
+{
+  "name": "smart-grocery-inventory-manager",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "dev:api": "npm --prefix apps/api run start:dev",
+    "dev:web": "npm --prefix apps/web run dev",
+    "build:api": "npm --prefix apps/api run build",
+    "build:web": "npm --prefix apps/web run build",
+    "test:api": "npm --prefix apps/api test",
+    "test:api:e2e": "npm --prefix apps/api run test:e2e"
+  }
+}
