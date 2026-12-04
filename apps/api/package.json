@@ -4,6 +4,7 @@
   "private": true,
   "scripts": {
     "build": "node node_modules/@nestjs/cli/bin/nest.js build",
+    "vercel-build": "node node_modules/prisma/build/index.js generate --schema=prisma/schema.prisma && node node_modules/prisma/build/index.js db push --schema=prisma/schema.prisma --skip-generate && node node_modules/@nestjs/cli/bin/nest.js build",
     "start": "node --env-file=.env dist/main",
     "start:dev": "node node_modules/@nestjs/cli/bin/nest.js start --watch",
     "prisma:generate": "node node_modules/prisma/build/index.js generate",
